@@ -2,7 +2,7 @@
 
 # 🦺 Safety & Environmental
 
-15 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 07:06 UTC.
+15 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 07:34 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
@@ -19,15 +19,15 @@
 | **Leidos** | Junior Missile System Safety Engineer | Huntsville, AL | 11d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Junior-Missile-System-Safety-Engineer_R-00198692) |
 | **Leidos** | Junior System Safety Engineer | Huntsville, AL | 11d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Junior-System-Safety-Engineer_R-00198695) |
 | **Coty** | HSE Trainee | Chartres, 28, FR, 28000 | 11d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.coty.com/job/Chartres-HSE-Trainee-28-28000/1464768233/) |
-| **Accenture** | Trust & Safety New Associate | — | 11d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Navi-Mumbai/Trust---Safety-New-Associate_AIOC-S01677521-1) |
+| **Accenture** | Trust & Safety New Associate | — | 12d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Navi-Mumbai/Trust---Safety-New-Associate_AIOC-S01677521-1) |
 | **Accenture** | Trust & Safety Associate | — | 12d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Hyderabad/Trust---Safety-Associate_AIOC-S01677090-1) |
-| **Accenture** | Trust & Safety Associate | — | 12d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Hyderabad/Trust---Safety-Associate_AIOC-S01677082-1) |
+| **Accenture** | Trust & Safety Associate | — | 13d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Hyderabad/Trust---Safety-Associate_AIOC-S01677082-1) |
 | **Accenture** | Trust & Safety Associate | — | 13d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Hyderabad/Trust---Safety-Associate_AIOC-S01677087-1) |
 
 ---
 
-> ### 4,560 more new grad roles are open right now
+> ### 4,551 more new grad roles are open right now
 >
-> This list is the **last 14 days**. **CareerKernel** holds all 6,270 open new grad roles and 400,000+ other openings from 2,781 employer career pages — searchable by field, location, employer and seniority, with the dead ones already removed and applications autofilled.
+> This list is the **last 14 days**. **CareerKernel** holds all 6,323 open new grad roles and 400,000+ other openings from 2,781 employer career pages — searchable by field, location, employer and seniority, with the dead ones already removed and applications autofilled.
 >
 > [**Get CareerKernel — free to try →**](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)

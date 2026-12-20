@@ -2,7 +2,7 @@
 
 # ⚙️ Hardware & Electrical
 
-14 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 07:06 UTC.
+14 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 07:34 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
@@ -25,8 +25,8 @@
 
 ---
 
-> ### 4,560 more new grad roles are open right now
+> ### 4,551 more new grad roles are open right now
 >
-> This list is the **last 14 days**. **CareerKernel** holds all 6,270 open new grad roles and 400,000+ other openings from 2,781 employer career pages — searchable by field, location, employer and seniority, with the dead ones already removed and applications autofilled.
+> This list is the **last 14 days**. **CareerKernel** holds all 6,323 open new grad roles and 400,000+ other openings from 2,781 employer career pages — searchable by field, location, employer and seniority, with the dead ones already removed and applications autofilled.
 >
 > [**Get CareerKernel — free to try →**](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)

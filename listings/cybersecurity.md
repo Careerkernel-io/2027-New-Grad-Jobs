@@ -2,12 +2,15 @@
 
 # 🔐 Cybersecurity
 
-29 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 07:06 UTC.
+31 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 07:34 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
 | Company | Role | Location | Posted | Visa | Apply |
 |---|---|---|---|---|---|
+| **GD Information Technology** | NCIS Cyber Systems Administrator - SecOps \| Active TS/SCI clearance | USA VA Quantico | 21h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Quantico/NCIS-Cyber-Systems-Administrator---SecOps---Active-TS-SCI-clearance_RQ234175-1) |
+| **Endurance Services** | Underwriting Trainee, Cyber E&O | Chicago, Illinois | 36h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://endurance.wd103.myworkdayjobs.com/sompointernational/job/Chicago-Illinois/Underwriting-Trainee--Cyber-E-O_R4858-2) |
+| **Endurance Services** | Underwriting Trainee, Cyber/E&O | San Francisco, California | 36h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://endurance.wd103.myworkdayjobs.com/sompointernational/job/San-Francisco-California/Underwriting-Trainee--Cyber-E-O_R4829) |
 | **AEP** | Cybersecurity Specialist – Operational Technology (OT) & Energy Delivery | 4 Locations | 42h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/New-Albany-OH/Cybersecurity-Specialist---Operational-Technology--OT----Energy-Delivery_R21907) |
 | **CME Group** | Cyber Defense Analyst I | Chicago - 20 S. Wacker | 44h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Cyber-Defense-Analyst-I_35073) |
 | **Booz Allen Hamilton** | Cybersecurity Analyst, Junior | Rome, NY | 2d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Cybersecurity-Analyst--Junior_R0255518) |
@@ -30,7 +33,6 @@
 | **AeroVironment** | Industrial Security Representative | San Luis Obispo, CA | 8d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://avav.wd1.myworkdayjobs.com/avav/job/San-Luis-Obispo-CA/Industrial-Security-Representative_9607) |
 | **AEP** | Data Analytics Cybersecurity Specialist | Columbus, OH | 8d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Data-Analytics-Cybersecurity-Specialist_R21458) |
 | **CACI** | Junior Software Engineer - Cybersecurity R&D | Florham Park, NJ, US | 8d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://caci.wd1.myworkdayjobs.com/external/job/Florham-Park-NJ-US/Junior-Software-Engineer---Cybersecurity-R-D_335944) |
-| **Booz Allen Hamilton** | Cybersecurity Test Engineer, Junior | Rome, NY | 8d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Cybersecurity-Test-Engineer--Junior_R0255157) |
 | **Wegmans Food Markets** | Store Security Specialist | Brooklyn, King of Prussia, Reston +5 more | 9d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://wegmans.wd1.myworkdayjobs.com/wegmans/job/Brooklyn/Store-Security-Specialist_R0303602) |
 | **RSM US** | Security Operations Center Analyst | San Salvador | 9d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://rsm.wd1.myworkdayjobs.com/rsmcareers/job/San-Salvador/Security-Operations-Center-Analyst_JR122685) |
 | **Seattle Children s** | Security Officer, Research | Seattle, WA | 10d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://seattlechildrens.wd5.myworkdayjobs.com/External/job/Seattle-WA/Security-Officer--Research_R265613) |
@@ -40,8 +42,8 @@
 
 ---
 
-> ### 4,560 more new grad roles are open right now
+> ### 4,551 more new grad roles are open right now
 >
-> This list is the **last 14 days**. **CareerKernel** holds all 6,270 open new grad roles and 400,000+ other openings from 2,781 employer career pages — searchable by field, location, employer and seniority, with the dead ones already removed and applications autofilled.
+> This list is the **last 14 days**. **CareerKernel** holds all 6,323 open new grad roles and 400,000+ other openings from 2,781 employer career pages — searchable by field, location, employer and seniority, with the dead ones already removed and applications autofilled.
 >
 > [**Get CareerKernel — free to try →**](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)

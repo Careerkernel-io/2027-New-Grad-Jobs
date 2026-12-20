@@ -2,12 +2,13 @@
 
 # 📋 Project & Program Management
 
-6 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 07:06 UTC.
+7 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 07:34 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
 | Company | Role | Location | Posted | Visa | Apply |
 |---|---|---|---|---|---|
+| **DTNA** | Project Coordinator | Detroit, MI US | 35h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Detroit-MI-US/Project-Coordinator_DT-21143-2) |
 | **Sartorius North America** | Service Project Coordinator | Bohemia, NY, United States of America | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://sartorius.wd3.myworkdayjobs.com/sartoriuscareers/job/Bohemia-NY-United-States-of-America/Service-Project-Coordinator_R43155) |
 | **AEP** | Project Coordinator Associate \| Competitive Transmission Projects | New Albany, OH | 4d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/New-Albany-OH/Project-Coordinator-Associate---Competitive-Transmission-Projects_R21800) |
 | **Ryan Companies US** | Project Coordinator I | Minneapolis, Dallas | 8d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://ryancompanies.wd5.myworkdayjobs.com/ryancompanies/job/Minneapolis/Project-Coordinator-I_R-102489) |
@@ -17,8 +18,8 @@
 
 ---
 
-> ### 4,560 more new grad roles are open right now
+> ### 4,551 more new grad roles are open right now
 >
-> This list is the **last 14 days**. **CareerKernel** holds all 6,270 open new grad roles and 400,000+ other openings from 2,781 employer career pages — searchable by field, location, employer and seniority, with the dead ones already removed and applications autofilled.
+> This list is the **last 14 days**. **CareerKernel** holds all 6,323 open new grad roles and 400,000+ other openings from 2,781 employer career pages — searchable by field, location, employer and seniority, with the dead ones already removed and applications autofilled.
 >
 > [**Get CareerKernel — free to try →**](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)

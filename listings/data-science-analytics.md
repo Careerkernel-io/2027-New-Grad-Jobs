@@ -2,14 +2,16 @@
 
 # 📊 Data Science & Analytics
 
-27 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 07:06 UTC.
+29 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 07:34 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
 | Company | Role | Location | Posted | Visa | Apply |
 |---|---|---|---|---|---|
+| **GD Information Technology** | Data Analyst - Junior | Any Location / Remote | 21h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Data-Analyst---Junior_RQ234347) |
 | **Inspire Brands** | Analyst, Brand Analytics- Arby's | Atlanta Support Center | 40h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://inspirebrands.wd5.myworkdayjobs.com/inspirecareers/job/Atlanta-Support-Center/Analyst--Brand-Analytics--Arby-s_JR42419) |
-| **Regeneron** | Business Intelligence Analyst | RENSS - GLOBAL VIEW | 40h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://regeneron.wd1.myworkdayjobs.com/Careers/job/RENSS---GLOBAL-VIEW/Business-Intelligence-Analyst_R53490) |
+| **Regeneron** | Business Intelligence Analyst | RENSS - GLOBAL VIEW | 41h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://regeneron.wd1.myworkdayjobs.com/Careers/job/RENSS---GLOBAL-VIEW/Business-Intelligence-Analyst_R53490) |
+| **GD Information Technology** | Data Engineer - Junior (Conversion) | Any Location / Remote | 45h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Data-Engineer---Junior--Conversion-_RQ234336) |
 | **The General Hospital** | Trauma data Analyst | Salem-MA | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Salem-MA/Trauma-data-Analyst_RQ4075240) |
 | **CVS Health** | Data Scientist - Pharmacy Benefits | IL - Work from home | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/IL---Work-from-home/Data-Scientist---Pharmacy-Benefits_R1134036) |
 | **Integrity Marketing Group** | Data Analyst (Remote) | Orange, CA | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://integritymarketing.wd1.myworkdayjobs.com/integrity/job/Orange-CA/Data-Analyst_JR5177) |
@@ -17,7 +19,7 @@
 | **McKesson** | Business Analyst, Commercial Analytics | 2 Locations | 3d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-OH-Columbus/Business-Analyst--Commercial-Analytics_JR0158980) |
 | **SLMG Saint Luke's Physician Group** | Centralized Interpreter Services Staffing and Analytics Specialist | Saint Luke's Hospital   \|   4401 Wornall Rd   \|   Kansas City   \|   MO | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://saintlukes.wd1.myworkdayjobs.com/saintlukeshealthcareers/job/Saint-Lukes-Hospital------4401-Wornall-Rd------Kansas-City------MO/Centralized-Interpreter-Services-Staffing-and-Analytics-Specialist_JobReq0061394) |
 | **Barclays Capital** | 2027 Customer and Digital - Data Science Graduate Programme Glasgow | Glasgow Campus | 3d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Glasgow-Campus/XMLNAME-2027-Customer-and-Digital---Data-Science-Graduate-Programme-Glasgow_JR-0000129328) |
-| **Booz Allen Hamilton** | Data Scientist, Junior | Arlington, VA, 2 Locations, San Diego, CA | 3d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/Data-Scientist--Junior_R0255451) |
+| **Booz Allen Hamilton** | Data Scientist, Junior | Arlington, VA, 2 Locations | 3d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/Data-Scientist--Junior_R0255451) |
 | **Northwestern Mutual** | Data Engineer (Hybrid) | Milwaukee, WI Corporate, Franklin, WI Corporate | 4d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://northwesternmutual.wd5.myworkdayjobs.com/CORPORATE-CAREERS/job/Milwaukee-WI-Corporate/Data-Engineer_JR-46544) |
 | **Barclays Capital** | 2027 Customer and Digital - Data Science Graduate Programme London | Canary Wharf, 1 Churchill Place | 4d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Customer-and-Digital---Data-Science-Graduate-Programme-London_JR-0000129330) |
 | **Accenture** | Junior Data Engineer | — | 4d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Assago/Data---AI-Advisory-Academy_R00267300) |
@@ -33,13 +35,13 @@
 | **Accenture Federal Services** | Cleared Junior Data Engineer | Crystal City, VA | 11d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://boards.greenhouse.io/accenturefederalservices/jobs/4735029006?gh_jid=4735029006) |
 | **Simon Management Assoc** | Data Engineer - Microsoft Fabric | Indianapolis, IN | 12d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://simon.wd1.myworkdayjobs.com/simon/job/Indianapolis-IN/Data-Engineer---Microsoft-Fabric_R14294) |
 | **CoStar Realty Information** | Account Executive (Inside Sales) - CoStar Data & Analytics - Arlington, VA | US-VA Arlington | 12d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://costar.wd1.myworkdayjobs.com/costarcareers/job/US-VA-Arlington/Account-Executive--Inside-Sales----CoStar-Data---Analytics---Arlington--VA_R40429) |
-| **Accenture** | Supply Chain Analytics & Planner | — | 12d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Manila/Supply-Chain-Analytics---Planner_ATCP-1543549-S448935) |
+| **Accenture** | Supply Chain Analytics & Planner | — | 13d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Manila/Supply-Chain-Analytics---Planner_ATCP-1543549-S448935) |
 | **Armstrong World Industries** | Junior Data Analyst Job | Lancaster, PA, US, 17603 | 13d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://jobs.armstrong.com/job/Lancaster-Junior-Data-Analyst-Job-PA-17603/1456600300/) |
 
 ---
 
-> ### 4,560 more new grad roles are open right now
+> ### 4,551 more new grad roles are open right now
 >
-> This list is the **last 14 days**. **CareerKernel** holds all 6,270 open new grad roles and 400,000+ other openings from 2,781 employer career pages — searchable by field, location, employer and seniority, with the dead ones already removed and applications autofilled.
+> This list is the **last 14 days**. **CareerKernel** holds all 6,323 open new grad roles and 400,000+ other openings from 2,781 employer career pages — searchable by field, location, employer and seniority, with the dead ones already removed and applications autofilled.
 >
 > [**Get CareerKernel — free to try →**](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
