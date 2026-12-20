@@ -2,14 +2,14 @@
 
 # 💻 Software Engineering
 
-97 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 13:05 UTC.
+97 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 13:09 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
-| **GD Information Technology** | Test Engineer - Jr | Any Location / Remote | 17h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Test-Engineer---Jr_RQ234346) |
-| **GD Information Technology** | Test Engineer - Mid | Any Location / Remote | 17h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Test-Engineer---Mid_RQ234373) |
+| **GD Information Technology** | Test Engineer - Jr | Any Location / Remote | 18h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Test-Engineer---Jr_RQ234346) |
+| **GD Information Technology** | Test Engineer - Mid | Any Location / Remote | 18h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Test-Engineer---Mid_RQ234373) |
 | **Walmart** | Front End Coach | (USA) AL MONTGOMERY 04407 WM SUPERCENTER, (USA) PA NORRISTOWN 03475 WM SUPERCENTER, (USA) GA BUFORD 03786 WM SUPERCENTER +5 more | 18h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://walmart.wd504.myworkdayjobs.com/walmartexternal/job/USA-MO-SHREWSBURY-03061-WM-SUPERCENTER/Front-End-Coach_R-2743519-2) |
 | **Steerbridge** | Junior Software Engineer | Vienna, VA | 41h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a) |
 | **DTNA** | Junior Full Stack Developer / BSA - CHEC | Fort Mill, SC US | 41h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Fort-Mill-SC-US/Junior-Full-Stack-Developer---BSA---CHEC_DT-21129) |
@@ -108,7 +108,7 @@
 
 ---
 
-> ### 4,442 more new grad roles are open right now
+> ### 4,444 more new grad roles are open right now
 >
 > This list is the **last 14 days**. **CareerKernel** holds all 6,186 open new grad roles and 400,000+ other openings from 2,781 employer career pages — searchable by field, location, employer and seniority, with the dead ones already removed and applications autofilled.
 >

@@ -2,7 +2,7 @@
 
 # 🏥 Healthcare & Pharmacy
 
-493 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 13:05 UTC.
+493 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 13:09 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
@@ -11,7 +11,7 @@
 | **Guardian Pharmacy Services Management** | Pharmacy Technician - Fulfillment | Murfreesboro, Tennessee, Missoula, Montana, Boca Raton, Florida +7 more | 17h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://guardianpharmacy.wd5.myworkdayjobs.com/guardian_pharmacy/job/Murfreesboro-Tennessee/Pharmacy-Technician---Fulfillment_R16824) |
 | **Sunrise Senior Living** | FT Wellness Nurse - LPN | Charlotte, NC - Sunrise on Providence | 17h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://sunriseseniorliving.wd12.myworkdayjobs.com/SUNRISE_EXT_CAREERS/job/Charlotte-NC---Sunrise-on-Providence/FT-Wellness-Nurse---LPN_JR134077) |
 | **Bon Secours Mercy Health** | Health Care Associate (HCA) - 5th Floor Intermediate - St. Joseph Warren Hospital | Warren, OH | 18h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://easyservice.wd5.myworkdayjobs.com/mercyhealthcareers/job/Warren-OH/Health-Care-Associate--HCA----5th-Floor-Intermediate---St-Joseph-Warren-Hospital_R284932-1) |
-| **Brownhealth** | ED Patient Care Technician - Pediatric | Rhode Island Hospital | 26h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Rhode-Island-Hospital/ED-Patient-Care-Technician---Pediatric_JR-117037) |
+| **Brownhealth** | ED Patient Care Technician - Pediatric | Rhode Island Hospital | 27h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Rhode-Island-Hospital/ED-Patient-Care-Technician---Pediatric_JR-117037) |
 | **UM Corp (Enterprise)** | Registered Nurse, Cardiovascular Intensive Care, Full-time | Miami, FL | 27h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://umiami.wd1.myworkdayjobs.com/umcareerstaff/job/Miami-FL/Registered-Nurse--Cardiovascular-Intensive-Care--Full-time_R100103884) |
 | **Memorial Sloan Kettering Cancer Center** | Pharmacy Technician \| Koch (Evening | New York, NY | 27h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://msk.wd108.myworkdayjobs.com/mskcc_careers_primary/job/New-York-NY/Pharmacy-Technician---Koch--Evening_105206-1) |
 | **The General Hospital** | Registered Nurse - PACU | Newton-MA | 27h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Newton-MA/Registered-Nurse---PACU_RQ4090340) |
@@ -106,7 +106,7 @@
 | **Bon Secours Mercy Health** | New Grad Registered Nurse (RN) - Med-Surg - St. Charles Hospital | Oregon, OH | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://easyservice.wd5.myworkdayjobs.com/mercyhealthcareers/job/Oregon-OH/New-Grad-Registered-Nurse--RN----Med-Surg---St-Charles-Hospital_R295184) |
 | **Allegheny Clinic** | Respiratory Therapist / Rotational / SEIU - Q | Natrona Heights PA, 15065, 1301 Carlisle Street | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Natrona-Heights-PA-15065-1301-Carlisle-Street/Respiratory-Therapist---Rotational---SEIU---Q_J292956) |
 | **Meijer Stores** | Pharmacy Technician Entry Level | Manitowoc, WI, Waterford, MI, Clinton Twp, MI +2 more | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://meijer.wd5.myworkdayjobs.com/meijer_stores_hourly/job/Manitowoc-WI/Pharmacy-Technician-Entry-Level_R000725917) |
-| **Giant Eagle** | Pharmacy Technician Trainee - Massillon Giant Eagle | — | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gianteagle.wd503.myworkdayjobs.com/GEExternalcareers/job/4152---Massillon---Supermarket/Pharmacy-Technician-Trainee---Massillon-Giant-Eagle_385538) |
+| **Giant Eagle** | Pharmacy Technician Trainee - Massillon Giant Eagle | — | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gianteagle.wd503.myworkdayjobs.com/GEExternalcareers/job/4152---Massillon---Supermarket/Pharmacy-Technician-Trainee---Massillon-Giant-Eagle_385538) |
 | **Aspendental** | Dental Assistant - Entry Level | Blasdell, New York, Manitowoc, Wisconsin, St. Peters, Missouri +145 more | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://aspendental.wd1.myworkdayjobs.com/careers_aspen_dental/job/Manitowoc-Wisconsin/Dental-Assistant---Entry-Level_R2026-015328) |
 | **SouthEast Alaska Regional Health Consortium** | Dental Assistant Trainee | AK - Sitka | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://searhc.wd5.myworkdayjobs.com/searhc/job/AK---Sitka/Dental-Assistant-Trainee_JR103079-5) |
 | **L.E. Cox Medical Centers** | Certified Nurse Assistant, Nurse Assistant, or Trainee - Pulmonary 300 W South - Day Shift | Springfield, MO | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://coxhealth.wd5.myworkdayjobs.com/coxhealth_external/job/Springfield-MO/Certified-Nurse-Assistant--Nurse-Assistant--or-Trainee---Pulmonary-300-W-South---Day-Shift_R21105) |
@@ -504,7 +504,7 @@
 
 ---
 
-> ### 4,442 more new grad roles are open right now
+> ### 4,444 more new grad roles are open right now
 >
 > This list is the **last 14 days**. **CareerKernel** holds all 6,186 open new grad roles and 400,000+ other openings from 2,781 employer career pages — searchable by field, location, employer and seniority, with the dead ones already removed and applications autofilled.
 >

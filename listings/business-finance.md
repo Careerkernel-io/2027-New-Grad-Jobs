@@ -2,7 +2,7 @@
 
 # 📈 Business & Finance
 
-597 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 13:05 UTC.
+596 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 13:09 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
@@ -604,11 +604,10 @@
 | **Penske Truck Leasing** | Sales and Operations Management Trainee | Hagerstown, MD, United States, Santa Ana, CA, United States, Melbourne, FL, United States +31 more | 13d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://fa-euyk-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2614467/) |
 | **XPO** | Local Business Development Executive, Entry Level Sales | Kernersville, NC, US, 27284, Fridley, MN, US, 55432 | 13d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://jobs.xpo.com/job/Kernersville-Local-Business-Development-Executive%2C-Entry-Level-Sales-NC-27284/1456436700/) |
 | **Navy Federal Credit Union** | DoW SkillBridge Fellowship - Systems Analyst (Finance) | Pensacola, FL, United States | 13d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35210/) |
-| **Petco** | Sales Specialist | 3825 - Eatontown, NJ, 3794 - Staten Island, NY, 2891 - York, PA +56 more | 13d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://petco.wd504.myworkdayjobs.com/External/job/2891---York-PA/Sales-Specialist_R386787) |
 
 ---
 
-> ### 4,442 more new grad roles are open right now
+> ### 4,444 more new grad roles are open right now
 >
 > This list is the **last 14 days**. **CareerKernel** holds all 6,186 open new grad roles and 400,000+ other openings from 2,781 employer career pages — searchable by field, location, employer and seniority, with the dead ones already removed and applications autofilled.
 >

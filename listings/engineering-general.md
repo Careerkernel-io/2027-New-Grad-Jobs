@@ -2,13 +2,13 @@
 
 # 🛠️ Engineering (general)
 
-98 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 13:05 UTC.
+97 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 13:09 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
-| **GD Information Technology** | Test Automation Engineer - Mid | Any Location / Remote | 17h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Test-Automation-Engineer---Mid_RQ234350) |
+| **GD Information Technology** | Test Automation Engineer - Mid | Any Location / Remote | 18h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Test-Automation-Engineer---Mid_RQ234350) |
 | **Sanofi** | Packaging Engineer | Northborough, MA | 27h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://sanofi.wd3.myworkdayjobs.com/SANOFICareers/job/Northborough-MA/Packaging-Engineer_R2880458-1) |
 | **STV Inc** | Office Engineer | 51st Avenue, Long Island City, New York, 2 Locations, Hartford, Connecticut | 41h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://stvinc.wd5.myworkdayjobs.com/stv/job/51st-Avenue-Long-Island-City-New-York/Office-Engineer_JR6719) |
 | **Cushman & Wakefield U.S** | Engineering Student | Client Site - USA - MA - Boston - 800 Boylston St | 42h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://cw.wd1.myworkdayjobs.com/external/job/Client-Site---USA---MA---Boston---800-Boylston-St/Engineering-Student_R347564-1) |
@@ -105,11 +105,10 @@
 | **GLOBALFOUNDRIES U.S** | Systems Engineer (2027 New College Graduate) | USA - Texas - Richardson | 13d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://globalfoundries.wd1.myworkdayjobs.com/external/job/USA---Texas---Richardson/Systems-Engineer--2027-New-College-Graduate-_JR-2604084) |
 | **Unilever** | Focused Improvement Engineer | Gateway Manufacturing Php | 13d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Gateway-Manufacturing-Php/Focused-Improvement-Engineer_R-1191454) |
 | **Qnity Electronics** | 2027 Entry Level Rotational Program Engineering - LEAP | Wilmington, Delaware, United States of America | 13d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.qnityelectronics.com/us/en/job/252536W/) |
-| **Accenture** | Packaged/SaaS Application Engineer | — | 13d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Packaged-SaaS-Application-Engineer_ATCI-5530049-S2016859-1) |
 
 ---
 
-> ### 4,442 more new grad roles are open right now
+> ### 4,444 more new grad roles are open right now
 >
 > This list is the **last 14 days**. **CareerKernel** holds all 6,186 open new grad roles and 400,000+ other openings from 2,781 employer career pages — searchable by field, location, employer and seniority, with the dead ones already removed and applications autofilled.
 >

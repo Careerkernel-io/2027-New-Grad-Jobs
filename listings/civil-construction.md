@@ -2,7 +2,7 @@
 
 # 🏗️ Civil & Construction
 
-24 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 13:05 UTC.
+24 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 13:09 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
@@ -35,7 +35,7 @@
 
 ---
 
-> ### 4,442 more new grad roles are open right now
+> ### 4,444 more new grad roles are open right now
 >
 > This list is the **last 14 days**. **CareerKernel** holds all 6,186 open new grad roles and 400,000+ other openings from 2,781 employer career pages — searchable by field, location, employer and seniority, with the dead ones already removed and applications autofilled.
 >

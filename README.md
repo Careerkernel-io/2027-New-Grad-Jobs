@@ -4,7 +4,7 @@
 
 # New Grad Jobs — United States
 
-**1,744 openings posted in the last 14 days** · **534 employers** · **Updated daily** · **Direct application links** · **No promoted listings**
+**1,742 openings posted in the last 14 days** · **534 employers** · **Updated daily** · **Direct application links** · **No promoted listings**
 
 [![Get CareerKernel](https://img.shields.io/badge/Get%20CareerKernel-free%20to%20try-E8432F?style=for-the-badge)](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad) [![Openings](https://img.shields.io/badge/openings-400%2C000%2B-15402E?style=for-the-badge)](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad) [![Career pages](https://img.shields.io/badge/career%20pages-2%2C781-15402E?style=for-the-badge)](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad) [![Updated](https://img.shields.io/badge/updated-daily-15402E?style=for-the-badge)](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
@@ -17,10 +17,10 @@ Graduate and entry-level professional roles at employers who publish on their ow
 ## What is in this list, and what is not
 
 **6,186 new grad roles are open right now** across these employers. This repository carries the
-**1,744** posted in the last **14 days** — the freshest slice, and the one still
-worth applying to. The other **4,442** are in the app, along with 400,000+ other openings.
+**1,742** posted in the last **14 days** — the freshest slice, and the one still
+worth applying to. The other **4,444** are in the app, along with 400,000+ other openings.
 
-> ### 4,442 more new grad roles are open right now
+> ### 4,444 more new grad roles are open right now
 >
 > This list is the **last 14 days**. **CareerKernel** holds all 6,186 open new grad roles and 400,000+ other openings from 2,781 employer career pages — searchable by field, location, employer and seniority, with the dead ones already removed and applications autofilled.
 >
@@ -35,7 +35,7 @@ worth applying to. The other **4,442** are in the app, along with 400,000+ other
 
 [<img src="assets/app.png" alt="CareerKernel on Windows" width="88%">](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
-*Every opening in this repository, plus 4,442 more, plus 400,000+ other roles — on your own machine.*
+*Every opening in this repository, plus 4,444 more, plus 400,000+ other roles — on your own machine.*
 
 </div>
 
@@ -52,16 +52,16 @@ worth applying to. The other **4,442** are in the app, along with 400,000+ other
 | ⚙️ [Hardware & Electrical](listings/hardware-electrical.md) | 14 |
 | 🔧 [Mechanical & Manufacturing](listings/mechanical-manufacturing.md) | 86 |
 | 🖥️ [IT & Infrastructure](listings/it-infrastructure.md) | 30 |
-| 📈 [Business & Finance](listings/business-finance.md) | 597 |
+| 📈 [Business & Finance](listings/business-finance.md) | 596 |
 | 🔬 [Science & Research](listings/science-research.md) | 172 |
 | 🏥 [Healthcare & Pharmacy](listings/healthcare-pharmacy.md) | 493 |
 | 🎨 [Design & Product](listings/design-product.md) | 16 |
 | 🏗️ [Civil & Construction](listings/civil-construction.md) | 24 |
 | 📋 [Project & Program Management](listings/project-program-management.md) | 7 |
 | 🦺 [Safety & Environmental](listings/safety-environmental.md) | 15 |
-| 🛠️ [Engineering (general)](listings/engineering-general.md) | 98 |
+| 🛠️ [Engineering (general)](listings/engineering-general.md) | 97 |
 
-15 categories · rebuilt every evening · last run **20 December 2026, 13:05 UTC**
+15 categories · rebuilt every evening · last run **20 December 2026, 13:09 UTC**
 
 ---
 
@@ -132,8 +132,8 @@ worth applying to. The other **4,442** are in the app, along with 400,000+ other
 
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
-| **GD Information Technology** | Test Engineer - Jr | Any Location / Remote | 17h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Test-Engineer---Jr_RQ234346) |
-| **GD Information Technology** | Test Engineer - Mid | Any Location / Remote | 17h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Test-Engineer---Mid_RQ234373) |
+| **GD Information Technology** | Test Engineer - Jr | Any Location / Remote | 18h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Test-Engineer---Jr_RQ234346) |
+| **GD Information Technology** | Test Engineer - Mid | Any Location / Remote | 18h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Test-Engineer---Mid_RQ234373) |
 | **Walmart** | Front End Coach | (USA) AL MONTGOMERY 04407 WM SUPERCENTER, (USA) PA NORRISTOWN 03475 WM SUPERCENTER, (USA) GA BUFORD 03786 WM SUPERCENTER +5 more | 18h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://walmart.wd504.myworkdayjobs.com/walmartexternal/job/USA-MO-SHREWSBURY-03061-WM-SUPERCENTER/Front-End-Coach_R-2743519-2) |
 | **Steerbridge** | Junior Software Engineer | Vienna, VA | 41h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a) |
 | **DTNA** | Junior Full Stack Developer / BSA - CHEC | Fort Mill, SC US | 41h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Fort-Mill-SC-US/Junior-Full-Stack-Developer---BSA---CHEC_DT-21129) |
@@ -208,7 +208,7 @@ worth applying to. The other **4,442** are in the app, along with 400,000+ other
 </details>
 
 <details>
-<summary><b>📈 Business & Finance</b> — 597 openings</summary>
+<summary><b>📈 Business & Finance</b> — 596 openings</summary>
 
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
@@ -223,7 +223,7 @@ worth applying to. The other **4,442** are in the app, along with 400,000+ other
 | **Accenture** | Procure to Pay Operations Associate | — | 27h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Procure-to-Pay-Operations-Associate_AIOC-S01679637-1) |
 | **Accenture** | Consulting Analyst - Supply Chain & Engineering | — | 27h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Midrand/Consulting-Analyst---Supply-Chain---Engineering_15001273) |
 
-**[See all 597 →](listings/business-finance.md)**
+**[See all 596 →](listings/business-finance.md)**
 
 </details>
 
@@ -255,7 +255,7 @@ worth applying to. The other **4,442** are in the app, along with 400,000+ other
 | **Guardian Pharmacy Services Management** | Pharmacy Technician - Fulfillment | Murfreesboro, Tennessee, Missoula, Montana, Boca Raton, Florida +7 more | 17h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://guardianpharmacy.wd5.myworkdayjobs.com/guardian_pharmacy/job/Murfreesboro-Tennessee/Pharmacy-Technician---Fulfillment_R16824) |
 | **Sunrise Senior Living** | FT Wellness Nurse - LPN | Charlotte, NC - Sunrise on Providence | 17h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://sunriseseniorliving.wd12.myworkdayjobs.com/SUNRISE_EXT_CAREERS/job/Charlotte-NC---Sunrise-on-Providence/FT-Wellness-Nurse---LPN_JR134077) |
 | **Bon Secours Mercy Health** | Health Care Associate (HCA) - 5th Floor Intermediate - St. Joseph Warren Hospital | Warren, OH | 18h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://easyservice.wd5.myworkdayjobs.com/mercyhealthcareers/job/Warren-OH/Health-Care-Associate--HCA----5th-Floor-Intermediate---St-Joseph-Warren-Hospital_R284932-1) |
-| **Brownhealth** | ED Patient Care Technician - Pediatric | Rhode Island Hospital | 26h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Rhode-Island-Hospital/ED-Patient-Care-Technician---Pediatric_JR-117037) |
+| **Brownhealth** | ED Patient Care Technician - Pediatric | Rhode Island Hospital | 27h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Rhode-Island-Hospital/ED-Patient-Care-Technician---Pediatric_JR-117037) |
 | **UM Corp (Enterprise)** | Registered Nurse, Cardiovascular Intensive Care, Full-time | Miami, FL | 27h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://umiami.wd1.myworkdayjobs.com/umcareerstaff/job/Miami-FL/Registered-Nurse--Cardiovascular-Intensive-Care--Full-time_R100103884) |
 | **Memorial Sloan Kettering Cancer Center** | Pharmacy Technician \| Koch (Evening | New York, NY | 27h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://msk.wd108.myworkdayjobs.com/mskcc_careers_primary/job/New-York-NY/Pharmacy-Technician---Koch--Evening_105206-1) |
 | **The General Hospital** | Registered Nurse - PACU | Newton-MA | 27h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Newton-MA/Registered-Nurse---PACU_RQ4090340) |
@@ -345,11 +345,11 @@ worth applying to. The other **4,442** are in the app, along with 400,000+ other
 </details>
 
 <details>
-<summary><b>🛠️ Engineering (general)</b> — 98 openings</summary>
+<summary><b>🛠️ Engineering (general)</b> — 97 openings</summary>
 
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
-| **GD Information Technology** | Test Automation Engineer - Mid | Any Location / Remote | 17h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Test-Automation-Engineer---Mid_RQ234350) |
+| **GD Information Technology** | Test Automation Engineer - Mid | Any Location / Remote | 18h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Test-Automation-Engineer---Mid_RQ234350) |
 | **Sanofi** | Packaging Engineer | Northborough, MA | 27h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://sanofi.wd3.myworkdayjobs.com/SANOFICareers/job/Northborough-MA/Packaging-Engineer_R2880458-1) |
 | **STV Inc** | Office Engineer | 51st Avenue, Long Island City, New York, 2 Locations, Hartford, Connecticut | 41h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://stvinc.wd5.myworkdayjobs.com/stv/job/51st-Avenue-Long-Island-City-New-York/Office-Engineer_JR6719) |
 | **Cushman & Wakefield U.S** | Engineering Student | Client Site - USA - MA - Boston - 800 Boylston St | 42h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://cw.wd1.myworkdayjobs.com/external/job/Client-Site---USA---MA---Boston---800-Boylston-St/Engineering-Student_R347564-1) |
@@ -360,7 +360,7 @@ worth applying to. The other **4,442** are in the app, along with 400,000+ other
 | **Trafigura Group** | Associate Forward Deployed Engineer - Houston | Houston - Traf Office | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://trafigura.wd3.myworkdayjobs.com/TrafiguraCareerSite/job/Houston---Traf-Office/Associate-Forward-Deployed-Engineer---Houston_R-019223) |
 | **GE Aerospace** | Machining Engineer - Hybrid | Gebze | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Gebze/Machining-Engineer---Hybrid_R5044847-1) |
 
-**[See all 98 →](listings/engineering-general.md)**
+**[See all 97 →](listings/engineering-general.md)**
 
 </details>
 
@@ -370,7 +370,7 @@ worth applying to. The other **4,442** are in the app, along with 400,000+ other
 
 | This repository | CareerKernel |
 |---|---|
-| 1,744 openings from the last 14 days | **6,186** new grad roles, plus 400,000+ other roles |
+| 1,742 openings from the last 14 days | **6,186** new grad roles, plus 400,000+ other roles |
 | new grad roles only | Internships, new grad, part-time and full-time, each with its own tab |
 | Company, role, location, link | Full descriptions, seniority and employment type |
 | Direct application links | Application autofill — fills the form, leaves it for you to review |
@@ -399,7 +399,7 @@ date are not shown here at all, because this list is defined by that date.
 **When a posting disappears** from the employer's board it is removed here on the next
 rebuild, rather than left to rot.
 
-**A tick in the H-1B history column** (773 of 1,744 listings) means that employer has approvals in
+**A tick in the H-1B history column** (772 of 1,742 listings) means that employer has approvals in
 USCIS records for fiscal years 2019–2023. It describes the employer's history. It is
 not a promise about this role, and a blank means no record rather than a refusal.
 
