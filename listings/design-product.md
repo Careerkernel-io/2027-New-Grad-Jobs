@@ -2,7 +2,7 @@
 
 # 🎨 Design & Product
 
-16 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 07:34 UTC.
+16 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 07:46 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
@@ -14,7 +14,7 @@
 | **Accenture** | Workplace Architect Junior F/H | — | 4d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Paris/Workplace-Architect-Junior-F-H_R00341794) |
 | **Eversource** | Distribution Design Associate Engineer (Hybrid Schedule) | 2 Locations | 5d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://eversource.wd1.myworkdayjobs.com/externalsite/job/East-Hampton-CT/Distribution-Design-Associate-Engineer--Hybrid-Schedule-_R-032194-1) |
 | **Bass Pro Outdoor World** | Jr Graphic Designer | Springfield, MO (Bass Pro Shops Base Camp) | 8d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://basspro.wd1.myworkdayjobs.com/careers/job/Springfield-MO-Bass-Pro-Shops-Base-Camp/Jr-Graphic-Designer_R273767) |
-| **Accenture** | Media & Graphics Design Associate | — | 10d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Media---Graphics-Design-Associate_AIOC-S01677648) |
+| **Accenture** | Media & Graphics Design Associate | — | 11d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Media---Graphics-Design-Associate_AIOC-S01677648) |
 | **Fannie Mae** | Single Family - Product Management - Associate | Plano, TX | 11d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://fanniemae.wd1.myworkdayjobs.com/fanniemaecareers/job/Plano-TX/Single-Family---Product-Management---Associate_JR3106) |
 | **Intel** | Design Verification Engineer | US, California, Santa Clara, 2 Locations | 11d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/Design-Verification-Engineer_JR0288930) |
 | **Specialized** | Early Career Level Graphic Designer | United States, CA, Morgan Hill (Office) | 11d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://specialized.wd5.myworkdayjobs.com/specialized_external_career_site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Level-Graphic-Designer_R0012114-1) |

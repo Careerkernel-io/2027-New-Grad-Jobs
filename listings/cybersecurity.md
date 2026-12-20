@@ -2,7 +2,7 @@
 
 # 🔐 Cybersecurity
 
-31 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 07:34 UTC.
+31 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 07:46 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
@@ -12,7 +12,7 @@
 | **Endurance Services** | Underwriting Trainee, Cyber E&O | Chicago, Illinois | 36h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://endurance.wd103.myworkdayjobs.com/sompointernational/job/Chicago-Illinois/Underwriting-Trainee--Cyber-E-O_R4858-2) |
 | **Endurance Services** | Underwriting Trainee, Cyber/E&O | San Francisco, California | 36h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://endurance.wd103.myworkdayjobs.com/sompointernational/job/San-Francisco-California/Underwriting-Trainee--Cyber-E-O_R4829) |
 | **AEP** | Cybersecurity Specialist – Operational Technology (OT) & Energy Delivery | 4 Locations | 42h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/New-Albany-OH/Cybersecurity-Specialist---Operational-Technology--OT----Energy-Delivery_R21907) |
-| **CME Group** | Cyber Defense Analyst I | Chicago - 20 S. Wacker | 44h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Cyber-Defense-Analyst-I_35073) |
+| **CME Group** | Cyber Defense Analyst I | Chicago - 20 S. Wacker | 45h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Cyber-Defense-Analyst-I_35073) |
 | **Booz Allen Hamilton** | Cybersecurity Analyst, Junior | Rome, NY | 2d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Cybersecurity-Analyst--Junior_R0255518) |
 | **Proofpoint** | Junior Security Research Engineer | 2 Locations | 2d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://proofpoint.wd5.myworkdayjobs.com/PROOFPOINTCareers/job/Argentina---Remote/Junior-Security-Research-Engineer_R15169-1) |
 | **GD Information Technology** | Network Security Engineer Junior | USA VA Ashburn | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Ashburn/Network-Security-Engineer-Junior_RQ230028-1) |

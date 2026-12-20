@@ -2,7 +2,7 @@
 
 # 🔧 Mechanical & Manufacturing
 
-89 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 07:34 UTC.
+89 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 07:46 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
@@ -11,7 +11,7 @@
 | **TaskUs** | Robotics Applications Engineer (Manila) | 3 Locations, New Braunfels, Texas, USA | 43h | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://taskus.wd1.myworkdayjobs.com/Careers/job/Pasig-NCR-Philippines/Robotics-Applications-Engineer--Manila-_R_2612_16929) |
 | **AutoNation** | Automotive Entry Level Technician | AutoNation Honda Miami Lakes, AutoNation Toyota Pinellas Park | 45h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://autonation.wd5.myworkdayjobs.com/Careers/job/AutoNation-Honda-Miami-Lakes/Automotive-Entry-Level-Technician_JR2026154151) |
 | **Caterpillar** | High School Trainee - Technical Manufacturing | Griffin, Georgia | 45h | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Griffin-Georgia/High-School-Trainee---Technical-Manufacturing_R0000410471) |
-| **Leidos** | Design Engineer I - Traffic Control/Permitting (New Grads Welcome!) | 7 Locations | 45h | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://leidos.wd5.myworkdayjobs.com/External/job/Remote-US/Design-Engineer-I---Traffic-Control-Permitting--New-Grads-Welcome--_R-00199514) |
+| **Leidos** | Design Engineer I - Traffic Control/Permitting (New Grads Welcome!) | 7 Locations | 46h | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://leidos.wd5.myworkdayjobs.com/External/job/Remote-US/Design-Engineer-I---Traffic-Control-Permitting--New-Grads-Welcome--_R-00199514) |
 | **FLIR** | IC Design Engineer | US - Chestnut Ridge, NY | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Chestnut-Ridge-NY/IC-Design-Engineer_REQ35494-1) |
 | **Epicor** | Technical Presales Engineer \| Manufacturing | US, Remote | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://epicorsoftware.wd5.myworkdayjobs.com/epicorjobs/job/US-Remote/Technical-Presales-Engineer---Manufacturing_JR105933) |
 | **Sierra Nevada** | Mechanical Engineer I (Contingent Upon Award) | 2 Locations, Hagerstown, MD | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Plano-TX/Mechanical-Engineer-I_R0031586) |

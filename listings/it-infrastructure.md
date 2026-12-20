@@ -2,7 +2,7 @@
 
 # 🖥️ IT & Infrastructure
 
-30 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 07:34 UTC.
+30 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 07:46 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
@@ -33,7 +33,7 @@
 | **GD Information Technology** | Network Engineer - Secret | USA VA Arlington | 9d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Arlington/Network-Engineer---Secret_RQ233654-1) |
 | **Accenture** | Junior System administrator (24/7 shifts) | — | 10d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Sofia/Junior-System-administrator--24-7-shifts-_14895606) |
 | **Leidos** | Jr. Transport Network Specialist | Honolulu, HI | 10d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://leidos.wd5.myworkdayjobs.com/External/job/Honolulu-HI/Jr-Transport-Network-Specialist_R-00192427) |
-| **Accenture** | The Strategy & Consulting Global Network SONG Practice \| Service Now | — | 10d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Kuala-Lumpur-Exchange-106/The-Strategy---Consulting-Global-Network-SONG-Practice---Service-Now_R00328113) |
+| **Accenture** | The Strategy & Consulting Global Network SONG Practice \| Service Now | — | 11d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Kuala-Lumpur-Exchange-106/The-Strategy---Consulting-Global-Network-SONG-Practice---Service-Now_R00328113) |
 | **Vantor Services** | Network Architect (TS/SCI) | El Segundo, CA | 11d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://maxar.wd1.myworkdayjobs.com/vantor/job/El-Segundo-CA/Network-Architect--TS-SCI-_R24988) |
 | **GD Information Technology** | Information Technology/Assurance (IT/IA) Specialist I | USA NM Albuquerque, USA OH Springfield, USA CA Los Angeles | 11d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-NM-Albuquerque/Information-Technology-Assurance--IT-IA--Specialist-I_RQ233647-1) |
 | **Accenture** | Junior Cloud Engineer in Athens | — | 11d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Athens/Junior-Cloud-Developer-in-Athens-or-Thessaloniki_R00285829) |

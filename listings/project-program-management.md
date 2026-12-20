@@ -2,13 +2,13 @@
 
 # 📋 Project & Program Management
 
-7 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 07:34 UTC.
+7 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 07:46 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
 | Company | Role | Location | Posted | Visa | Apply |
 |---|---|---|---|---|---|
-| **DTNA** | Project Coordinator | Detroit, MI US | 35h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Detroit-MI-US/Project-Coordinator_DT-21143-2) |
+| **DTNA** | Project Coordinator | Detroit, MI US | 36h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Detroit-MI-US/Project-Coordinator_DT-21143-2) |
 | **Sartorius North America** | Service Project Coordinator | Bohemia, NY, United States of America | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://sartorius.wd3.myworkdayjobs.com/sartoriuscareers/job/Bohemia-NY-United-States-of-America/Service-Project-Coordinator_R43155) |
 | **AEP** | Project Coordinator Associate \| Competitive Transmission Projects | New Albany, OH | 4d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/New-Albany-OH/Project-Coordinator-Associate---Competitive-Transmission-Projects_R21800) |
 | **Ryan Companies US** | Project Coordinator I | Minneapolis, Dallas | 8d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://ryancompanies.wd5.myworkdayjobs.com/ryancompanies/job/Minneapolis/Project-Coordinator-I_R-102489) |

@@ -2,19 +2,19 @@
 
 # 🛠️ Engineering (general)
 
-99 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 07:34 UTC.
+99 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 07:46 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
 | Company | Role | Location | Posted | Visa | Apply |
 |---|---|---|---|---|---|
 | **GD Information Technology** | Test Automation Engineer - Mid | Any Location / Remote | 12h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Test-Automation-Engineer---Mid_RQ234350) |
-| **Sanofi** | Packaging Engineer | Northborough, MA | 21h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://sanofi.wd3.myworkdayjobs.com/SANOFICareers/job/Northborough-MA/Packaging-Engineer_R2880458-1) |
-| **STV Inc** | Office Engineer | 51st Avenue, Long Island City, New York, 2 Locations, Hartford, Connecticut | 35h | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://stvinc.wd5.myworkdayjobs.com/stv/job/51st-Avenue-Long-Island-City-New-York/Office-Engineer_JR6719) |
+| **Sanofi** | Packaging Engineer | Northborough, MA | 22h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://sanofi.wd3.myworkdayjobs.com/SANOFICareers/job/Northborough-MA/Packaging-Engineer_R2880458-1) |
+| **STV Inc** | Office Engineer | 51st Avenue, Long Island City, New York, 2 Locations, Hartford, Connecticut | 36h | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://stvinc.wd5.myworkdayjobs.com/stv/job/51st-Avenue-Long-Island-City-New-York/Office-Engineer_JR6719) |
 | **Cushman & Wakefield U.S** | Engineering Student | Client Site - USA - MA - Boston - 800 Boylston St | 36h | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://cw.wd1.myworkdayjobs.com/external/job/Client-Site---USA---MA---Boston---800-Boylston-St/Engineering-Student_R347564-1) |
 | **SLR International** | Bridge Engineer- Entry Level | 8 Locations | 36h | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://slrconsulting.wd103.myworkdayjobs.com/slrcareers/job/Cheshire-Connecticut-USA/Bridge-Engineer--Entry-Level_JR102972) |
 | **Airbus Americas** | Junior Aerodynamics Engineer | Getafe | 37h | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://ag.wd3.myworkdayjobs.com/airbus/job/Getafe/Junior-Aerodynamics-Engineer_JR10467698) |
-| **General Mills** | R&D Packaging Engineer I | Tilloy les Mofflaines, FR, Rooty Hill, NSW | 40h | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://genmills.wd1.myworkdayjobs.com/GMI_External_Careers/job/Tilloy-les-Mofflaines-FR/R-D-Packaging-Engineer-I_10132679) |
+| **General Mills** | R&D Packaging Engineer I | Tilloy les Mofflaines, FR, Rooty Hill, NSW | 41h | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://genmills.wd1.myworkdayjobs.com/GMI_External_Careers/job/Tilloy-les-Mofflaines-FR/R-D-Packaging-Engineer-I_10132679) |
 | **Rockwell Automation** | Associate Engineer Managed Support | 2 Locations | 43h | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://rockwellautomation.wd1.myworkdayjobs.com/external_rockwell_automation/job/Noida-India/Associate-Engineer-Managed-Support_R26-6949-1) |
 | **Trafigura Group** | Associate Forward Deployed Engineer - Houston | Houston - Traf Office | 43h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://trafigura.wd3.myworkdayjobs.com/TrafiguraCareerSite/job/Houston---Traf-Office/Associate-Forward-Deployed-Engineer---Houston_R-019223) |
 | **GE Aerospace** | Machining Engineer - Hybrid | Gebze | 43h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Gebze/Machining-Engineer---Hybrid_R5044847-1) |
@@ -80,7 +80,7 @@
 | **Fluor** | Associate Process/Specialty Engineer I- Process New Graduate | Houston, US-TX, United States | 10d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.fluor.com/careers/job/1099557344167) |
 | **Accenture** | Test Automation Engineer | — | 10d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Mumbai/Test-Automation-Engineer_ATCI-5937778-S2078367-1) |
 | **Accenture** | Infrastructure Engineer | — | 10d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Jaipur/Infrastructure-Engineer_ATCI-5707292-S2063688-1) |
-| **Accenture** | Engineering Services Practitioner | — | 10d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Engineering-Services-Practitioner_ATCI-4972925-S1926191-1) |
+| **Accenture** | Engineering Services Practitioner | — | 11d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Engineering-Services-Practitioner_ATCI-4972925-S1926191-1) |
 | **CF Industries** | Project Engineer | Woodward,OK | 11d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://cfindustries.wd1.myworkdayjobs.com/Careers/job/WoodwardOK/Project-Engineer_R0008500) |
 | **City of Austin** | Power System Graduate Engineer (Transmission Engineering) - Austin Energy | Austin Energy | 11d | ✅ Sponsor | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://austintexas.wd5.myworkdayjobs.com/coa_careers/job/Austin-Energy/Power-System-Graduate-Engineer--Transmission-Engineering----Austin-Energy_JR106099) |
 | **CACI** | Junior Systems Engineer | Sarasota, FL, US, King George, VA, US, Colorado Springs, CO, US | 11d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://caci.wd1.myworkdayjobs.com/external/job/Sarasota-FL-US/Junior-Systems-Engineer_335876) |
