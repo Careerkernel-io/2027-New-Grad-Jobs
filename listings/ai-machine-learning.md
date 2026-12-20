@@ -2,17 +2,17 @@
 
 # 🤖 AI & Machine Learning
 
-35 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 08:08 UTC.
+35 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 08:34 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
 | **GD Information Technology** | AI Engineer Associate | USA VA Falls Church | 22h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1) |
-| **Hartford Fire Ins** | Director, Early Career Programs, Technology, Data & AI | 2 Locations | 36h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://thehartford.wd5.myworkdayjobs.com/careers_external/job/Hartford-CT/Director--Early-Career-Programs--Technology--Data---AI_R2628163) |
+| **Hartford Fire Ins** | Director, Early Career Programs, Technology, Data & AI | 2 Locations | 37h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://thehartford.wd5.myworkdayjobs.com/careers_external/job/Hartford-CT/Director--Early-Career-Programs--Technology--Data---AI_R2628163) |
 | **Anthropic** | Associate Applied AI, Rotational Program | San Francisco, CA | 38h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) |
 | **Accenture** | Junior Software Engineer AI Enabled | — | 45h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Napoli/Junior-Software-Engineer-AI-Enabled_R00360727) |
-| **Accenture** | Junior Hybrid Cloud & Agentic AI Analyst (all genders) | — | 46h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Kronberg/Junior-Hybrid-Cloud---Agentic-AI-Analyst--all-genders-_R00383004) |
+| **Accenture** | Junior Hybrid Cloud & Agentic AI Analyst (all genders) | — | 47h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Kronberg/Junior-Hybrid-Cloud---Agentic-AI-Analyst--all-genders-_R00383004) |
 | **Goaly** | AI Infra Engineer -- Early Career | Palo Alto, CA, USA | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265) |
 | **Booz Allen Hamilton** | Agentic AI Engineer | 2 Locations, 3 Locations, McLean, VA +1 more | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Alexandria-VA/Agentic-AI-Engineer_R0249306) |
 | **Accenture** | Junior Consultant AI Strategy – Industry & Enterprise | — | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Amsterdam/Junior-Consultant-AI-Strategy---Strategy---Consulting_R00334289) |

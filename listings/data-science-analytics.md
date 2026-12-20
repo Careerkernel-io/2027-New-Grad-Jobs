@@ -2,7 +2,7 @@
 
 # 📊 Data Science & Analytics
 
-29 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 08:08 UTC.
+29 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 08:34 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
@@ -10,7 +10,7 @@
 |---|---|---|---|---|---|
 | **GD Information Technology** | Data Analyst - Junior | Any Location / Remote | 22h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Data-Analyst---Junior_RQ234347) |
 | **Inspire Brands** | Analyst, Brand Analytics- Arby's | Atlanta Support Center | 41h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://inspirebrands.wd5.myworkdayjobs.com/inspirecareers/job/Atlanta-Support-Center/Analyst--Brand-Analytics--Arby-s_JR42419) |
-| **Regeneron** | Business Intelligence Analyst | RENSS - GLOBAL VIEW | 41h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://regeneron.wd1.myworkdayjobs.com/Careers/job/RENSS---GLOBAL-VIEW/Business-Intelligence-Analyst_R53490) |
+| **Regeneron** | Business Intelligence Analyst | RENSS - GLOBAL VIEW | 42h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://regeneron.wd1.myworkdayjobs.com/Careers/job/RENSS---GLOBAL-VIEW/Business-Intelligence-Analyst_R53490) |
 | **GD Information Technology** | Data Engineer - Junior (Conversion) | Any Location / Remote | 46h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Data-Engineer---Junior--Conversion-_RQ234336) |
 | **The General Hospital** | Trauma data Analyst | Salem-MA | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Salem-MA/Trauma-data-Analyst_RQ4075240) |
 | **CVS Health** | Data Scientist - Pharmacy Benefits | IL - Work from home | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/IL---Work-from-home/Data-Scientist---Pharmacy-Benefits_R1134036) |

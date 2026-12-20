@@ -2,13 +2,13 @@
 
 # 🖥️ IT & Infrastructure
 
-30 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 08:08 UTC.
+30 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 08:34 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
-| **Elanco US** | Network Automation Engineer | UK - Hook | 41h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://elanco.wd5.myworkdayjobs.com/external_career/job/UK---Hook/Network-Automation-Engineer_R0028382) |
+| **Elanco US** | Network Automation Engineer | UK - Hook | 42h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://elanco.wd5.myworkdayjobs.com/external_career/job/UK---Hook/Network-Automation-Engineer_R0028382) |
 | **Centrica** | Cloud Defence Associate Engineer | 2 Locations | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Cloud-Defence-Associate-Engineer_R0092949) |
 | **Accenture** | Trainee Transformation Consultant – IT-Projekte (all genders) | — | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Kronberg/Trainee-Transformation-Consultant---IT-Projekte--all-genders-_R00382471) |
 | **Company 19 - John Hancock Life Insurance Company (U.S.A.)** | IT Business Systems Analyst | 2 Locations | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs/job/Toronto-Ontario/IT-Business-Systems-Analyst_JR26120574-1) |
@@ -27,7 +27,7 @@
 | **The Ohio State University** | Newark IT Service Desk Student Technician | Newark Campus | 8d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://osu.wd1.myworkdayjobs.com/osucareers/job/Newark-Campus/Newark-IT-Service-Desk-Student-Technician_R160443-1) |
 | **Ciena** | EMEA Network Engineer - New Grad | 2 Locations | 8d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://ciena.wd5.myworkdayjobs.com/Careers/job/Remote-Poland/EMEA-Network-Engineer---New-Grad_R032021) |
 | **Citigroup** | IT Quality Analyst | 2 Locations | 8d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/IT-Quality-Analyst_261005046-1) |
-| **ChenMed** | Associate Systems Administrator | Corporate Office | 8d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://chenmed.wd1.myworkdayjobs.com/chenmed/job/Corporate-Office/Associate-Systems-Administrator_R0051236) |
+| **ChenMed** | Associate Systems Administrator | Corporate Office | 9d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://chenmed.wd1.myworkdayjobs.com/chenmed/job/Corporate-Office/Associate-Systems-Administrator_R0051236) |
 | **Assurant** | IT Auditor (SOX + Cloud platform and infra + internal Audit) | 3 Locations | 9d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://assurant.wd1.myworkdayjobs.com/assurant_careers/job/Bengaluru/IT-Auditor--4--Years-in-IT-audit---SOX---Cloud-platform-and-infra---internal-Audit-_R-115921-1) |
 | **TaskUs** | IT Applications Analyst (Workday) | 5 Locations | 9d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://taskus.wd1.myworkdayjobs.com/Careers/job/Chennai-India/IT-Applications-Analyst--Workday--_R_2612_16045) |
 | **GD Information Technology** | Network Engineer - Secret | USA VA Arlington | 9d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Arlington/Network-Engineer---Secret_RQ233654-1) |

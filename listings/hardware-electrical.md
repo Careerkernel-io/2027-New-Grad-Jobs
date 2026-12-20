@@ -2,7 +2,7 @@
 
 # ⚙️ Hardware & Electrical
 
-14 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 08:08 UTC.
+14 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 08:34 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
@@ -11,7 +11,7 @@
 | **FLIR** | RF Electrical Engineer | US - Rancho Cordova, CA (TDY) | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Rancho-Cordova-CA-TDY/RF-Electrical-Engineer_REQ38483) |
 | **Graybar Electric Company** | Sales Trainee - Electrical Utility | Kansas City, MO | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://graybar.wd1.myworkdayjobs.com/careers/job/Kansas-City-MO/Sales-Trainee---Electrical-Utility_R264988-1) |
 | **Generac** | Electrical Test Technician– 2nd Shift | Sussex, WI - USA | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://generac.wd5.myworkdayjobs.com/External/job/Sussex-WI---USA/Electrical-Test-Technician--2nd-Shift_JR19303) |
-| **Acciona** | Site Engineer - Electrical (Substations) | 2 Locations | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://acciona.wd3.myworkdayjobs.com/ACCIONA_Employment_Channel/job/Sydney/Site-Engineer---Electrical_20091884-1) |
+| **Acciona** | Site Engineer - Electrical (Substations) | 2 Locations | 4d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://acciona.wd3.myworkdayjobs.com/ACCIONA_Employment_Channel/job/Sydney/Site-Engineer---Electrical_20091884-1) |
 | **Surbanajurong** | Graduate Engineer - ITS and Electrical, Roads & Highways | Gold Coast | 4d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://surbanajurong.wd3.myworkdayjobs.com/careersatsmec/job/Gold-Coast/Graduate-Engineer---ITS-and-Electrical--Roads---Highways_JR120305) |
 | **Intel** | Memory Circuit Design Engineer | US, Texas, Austin | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://intel.wd1.myworkdayjobs.com/External/job/US-Texas-Austin/Memory-Circuit-Design-Engineer_JR0286626) |
 | **Boeing** | Aircraft Assembly Electrical Mechanic | USA - North Charleston, SC | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://boeing.wd1.myworkdayjobs.com/External_Careers/job/USA---North-Charleston-SC/Aircraft-Assembly-Electrical-Mechanic_JR2026531794-1) |
