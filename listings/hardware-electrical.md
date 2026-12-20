@@ -2,20 +2,20 @@
 
 # ⚙️ Hardware & Electrical
 
-14 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 08:34 UTC.
+14 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 13:05 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
 | **FLIR** | RF Electrical Engineer | US - Rancho Cordova, CA (TDY) | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Rancho-Cordova-CA-TDY/RF-Electrical-Engineer_REQ38483) |
-| **Graybar Electric Company** | Sales Trainee - Electrical Utility | Kansas City, MO | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://graybar.wd1.myworkdayjobs.com/careers/job/Kansas-City-MO/Sales-Trainee---Electrical-Utility_R264988-1) |
+| **Graybar Electric Company** | Sales Trainee - Electrical Utility | Kansas City, MO | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://graybar.wd1.myworkdayjobs.com/careers/job/Kansas-City-MO/Sales-Trainee---Electrical-Utility_R264988-1) |
 | **Generac** | Electrical Test Technician– 2nd Shift | Sussex, WI - USA | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://generac.wd5.myworkdayjobs.com/External/job/Sussex-WI---USA/Electrical-Test-Technician--2nd-Shift_JR19303) |
 | **Acciona** | Site Engineer - Electrical (Substations) | 2 Locations | 4d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://acciona.wd3.myworkdayjobs.com/ACCIONA_Employment_Channel/job/Sydney/Site-Engineer---Electrical_20091884-1) |
 | **Surbanajurong** | Graduate Engineer - ITS and Electrical, Roads & Highways | Gold Coast | 4d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://surbanajurong.wd3.myworkdayjobs.com/careersatsmec/job/Gold-Coast/Graduate-Engineer---ITS-and-Electrical--Roads---Highways_JR120305) |
 | **Intel** | Memory Circuit Design Engineer | US, Texas, Austin | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://intel.wd1.myworkdayjobs.com/External/job/US-Texas-Austin/Memory-Circuit-Design-Engineer_JR0286626) |
 | **Boeing** | Aircraft Assembly Electrical Mechanic | USA - North Charleston, SC | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://boeing.wd1.myworkdayjobs.com/External_Careers/job/USA---North-Charleston-SC/Aircraft-Assembly-Electrical-Mechanic_JR2026531794-1) |
-| **Lamb Weston** | Electrical Maintenance | Park Rapids, MN, USA (Plant) | 5d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://lambweston.wd1.myworkdayjobs.com/lamb_external/job/Park-Rapids-MN-USA-Plant/Electrical-Maintenance_Req-272437) |
+| **Lamb Weston** | Electrical Maintenance | Park Rapids, MN, USA (Plant) | 6d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://lambweston.wd1.myworkdayjobs.com/lamb_external/job/Park-Rapids-MN-USA-Plant/Electrical-Maintenance_Req-272437) |
 | **Capgemini** | Jr/Intermediate Embedded AUTOSAR Engineer - Onsite Santiago de Queréataro | Aguascalientes, MX | 9d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.capgemini.com/job/Aguascalientes-JrIntermediate-Embedded-AUTOSAR-Engineer-Onsite-Santiago-de-Quer%C3%A9ataro/1465277233/) |
 | **Cleveland-Cliffs Steel** | Electrical Engineer | Mansfield Works, New Carlisle Works, Indiana Harbor +1 more | 10d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://aksteel.wd1.myworkdayjobs.com/careers/job/Mansfield-Works/Electrical-Engineer_R14237) |
 | **Leidos** | Early Career Electrical Design Engineer | Huntsville, AL | 11d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Early-Career-Electrical-Design-Engineer_R-00198679) |
@@ -25,7 +25,7 @@
 
 ---
 
-> ### 4,440 more new grad roles are open right now
+> ### 4,442 more new grad roles are open right now
 >
 > This list is the **last 14 days**. **CareerKernel** holds all 6,186 open new grad roles and 400,000+ other openings from 2,781 employer career pages — searchable by field, location, employer and seniority, with the dead ones already removed and applications autofilled.
 >

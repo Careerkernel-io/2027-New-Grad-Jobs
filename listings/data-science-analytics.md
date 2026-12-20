@@ -2,20 +2,20 @@
 
 # 📊 Data Science & Analytics
 
-29 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 08:34 UTC.
+29 new grad roles posted in the last 14 days, newest first. Last rebuilt 20 December 2026, 13:05 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
-| **GD Information Technology** | Data Analyst - Junior | Any Location / Remote | 22h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Data-Analyst---Junior_RQ234347) |
-| **Inspire Brands** | Analyst, Brand Analytics- Arby's | Atlanta Support Center | 41h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://inspirebrands.wd5.myworkdayjobs.com/inspirecareers/job/Atlanta-Support-Center/Analyst--Brand-Analytics--Arby-s_JR42419) |
-| **Regeneron** | Business Intelligence Analyst | RENSS - GLOBAL VIEW | 42h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://regeneron.wd1.myworkdayjobs.com/Careers/job/RENSS---GLOBAL-VIEW/Business-Intelligence-Analyst_R53490) |
-| **GD Information Technology** | Data Engineer - Junior (Conversion) | Any Location / Remote | 46h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Data-Engineer---Junior--Conversion-_RQ234336) |
+| **GD Information Technology** | Data Analyst - Junior | Any Location / Remote | 27h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Data-Analyst---Junior_RQ234347) |
+| **Inspire Brands** | Analyst, Brand Analytics- Arby's | Atlanta Support Center | 46h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://inspirebrands.wd5.myworkdayjobs.com/inspirecareers/job/Atlanta-Support-Center/Analyst--Brand-Analytics--Arby-s_JR42419) |
+| **Regeneron** | Business Intelligence Analyst | RENSS - GLOBAL VIEW | 46h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://regeneron.wd1.myworkdayjobs.com/Careers/job/RENSS---GLOBAL-VIEW/Business-Intelligence-Analyst_R53490) |
+| **GD Information Technology** | Data Engineer - Junior (Conversion) | Any Location / Remote | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Data-Engineer---Junior--Conversion-_RQ234336) |
 | **The General Hospital** | Trauma data Analyst | Salem-MA | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Salem-MA/Trauma-data-Analyst_RQ4075240) |
 | **CVS Health** | Data Scientist - Pharmacy Benefits | IL - Work from home | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/IL---Work-from-home/Data-Scientist---Pharmacy-Benefits_R1134036) |
 | **Integrity Marketing Group** | Data Analyst (Remote) | Orange, CA | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://integritymarketing.wd1.myworkdayjobs.com/integrity/job/Orange-CA/Data-Analyst_JR5177) |
-| **Airbus Americas** | Junior Big Data Scientist for the Services Analytics Plateau | Getafe | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://ag.wd3.myworkdayjobs.com/airbus/job/Getafe/Junior-Big-Data-Scientist-for-the-Services-Analytics-Plateau_JR10466217) |
+| **Airbus Americas** | Junior Big Data Scientist for the Services Analytics Plateau | Getafe | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://ag.wd3.myworkdayjobs.com/airbus/job/Getafe/Junior-Big-Data-Scientist-for-the-Services-Analytics-Plateau_JR10466217) |
 | **McKesson** | Business Analyst, Commercial Analytics | 2 Locations | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-OH-Columbus/Business-Analyst--Commercial-Analytics_JR0158980) |
 | **SLMG Saint Luke's Physician Group** | Centralized Interpreter Services Staffing and Analytics Specialist | Saint Luke's Hospital   \|   4401 Wornall Rd   \|   Kansas City   \|   MO | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://saintlukes.wd1.myworkdayjobs.com/saintlukeshealthcareers/job/Saint-Lukes-Hospital------4401-Wornall-Rd------Kansas-City------MO/Centralized-Interpreter-Services-Staffing-and-Analytics-Specialist_JobReq0061394) |
 | **Barclays Capital** | 2027 Customer and Digital - Data Science Graduate Programme Glasgow | Glasgow Campus | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Glasgow-Campus/XMLNAME-2027-Customer-and-Digital---Data-Science-Graduate-Programme-Glasgow_JR-0000129328) |
@@ -24,7 +24,7 @@
 | **Barclays Capital** | 2027 Customer and Digital - Data Science Graduate Programme London | Canary Wharf, 1 Churchill Place | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Customer-and-Digital---Data-Science-Graduate-Programme-London_JR-0000129330) |
 | **Accenture** | Junior Data Engineer | — | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Assago/Data---AI-Advisory-Academy_R00267300) |
 | **Driscoll Children's Hospital** | Medical Student Analytics & Scheduling | Corpus Christi, TX | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://driscoll.wd1.myworkdayjobs.com/dhs/job/Corpus-Christi-TX/Medical-Student-Analytics---Scheduling_JR112591) |
-| **Bank of America** | Client Quantitative Analyst I | 7 Locations, 12 Locations | 5d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://ghr.wd1.myworkdayjobs.com/us-emplsv/job/Jacksonville/Client-Quantitative-Analyst-I_26034513) |
+| **Bank of America** | Client Quantitative Analyst I | 7 Locations, 12 Locations | 6d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://ghr.wd1.myworkdayjobs.com/us-emplsv/job/Jacksonville/Client-Quantitative-Analyst-I_26034513) |
 | **Roblox** | [2027] Data Scientist - PhD Early Career - Economy | San Mateo, CA, United States | 9d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://careers.roblox.com/jobs/8379556?gh_jid=8379556) |
 | **KLA** | Data Scientist | Ann Arbor, MI | 9d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://kla.wd1.myworkdayjobs.com/annarbor/job/Ann-Arbor-MI/Data-Scientist_2642917) |
 | **HD Supply Management** | Data Analytics Specialist | Atlanta-GA-US | 9d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://hdsupply.wd1.myworkdayjobs.com/external/job/Atlanta-GA-US/Data-Analytics-Specialist_R26006030) |
@@ -40,7 +40,7 @@
 
 ---
 
-> ### 4,440 more new grad roles are open right now
+> ### 4,442 more new grad roles are open right now
 >
 > This list is the **last 14 days**. **CareerKernel** holds all 6,186 open new grad roles and 400,000+ other openings from 2,781 employer career pages — searchable by field, location, employer and seniority, with the dead ones already removed and applications autofilled.
 >
