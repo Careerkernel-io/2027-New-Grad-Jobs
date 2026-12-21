@@ -2,24 +2,24 @@
 
 # 🔐 Cybersecurity
 
-32 new grad roles posted in the last 14 days, newest first. Last rebuilt 21 December 2026, 08:48 UTC.
+32 new grad roles posted in the last 14 days, newest first. Last rebuilt 21 December 2026, 12:30 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
-| **GD Information Technology** | Cloud Security Architect | Any Location / Remote | 25h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Cloud-Security-Architect_RQ234202) |
-| **GD Information Technology** | NCIS Cyber Systems Administrator - SecOps \| Active TS/SCI clearance | USA VA Quantico | 46h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Quantico/NCIS-Cyber-Systems-Administrator---SecOps---Active-TS-SCI-clearance_RQ234175-1) |
+| **GD Information Technology** | Cloud Security Architect | Any Location / Remote | 29h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Cloud-Security-Architect_RQ234202) |
+| **GD Information Technology** | NCIS Cyber Systems Administrator - SecOps \| Active TS/SCI clearance | USA VA Quantico | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Quantico/NCIS-Cyber-Systems-Administrator---SecOps---Active-TS-SCI-clearance_RQ234175-1) |
 | **Allina Health** | Security Operations Center Dispatcher | Abbott Northwestern Hospital, Mercy Hospital | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://allina.wd5.myworkdayjobs.com/External/job/Abbott-Northwestern-Hospital/Security-Operations-Center-Dispatcher_R-0077598) |
 | **Insulet** | Cybersecurity Analyst | 2 Locations | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://insulet.wd5.myworkdayjobs.com/INSULETCareers/job/US---Massachusetts/Cybersecurity-Analyst_REQ-2026-19212) |
 | **Endurance Services** | Underwriting Trainee, Cyber E&O | Chicago, Illinois | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://endurance.wd103.myworkdayjobs.com/sompointernational/job/Chicago-Illinois/Underwriting-Trainee--Cyber-E-O_R4858-2) |
 | **Endurance Services** | Underwriting Trainee, Cyber/E&O | San Francisco, California | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://endurance.wd103.myworkdayjobs.com/sompointernational/job/San-Francisco-California/Underwriting-Trainee--Cyber-E-O_R4829) |
 | **AEP** | Cybersecurity Specialist – Operational Technology (OT) & Energy Delivery | 4 Locations | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/New-Albany-OH/Cybersecurity-Specialist---Operational-Technology--OT----Energy-Delivery_R21907) |
-| **CME Group** | Cyber Defense Analyst I | Chicago - 20 S. Wacker | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Cyber-Defense-Analyst-I_35073) |
+| **CME Group** | Cyber Defense Analyst I | Chicago - 20 S. Wacker | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Cyber-Defense-Analyst-I_35073) |
 | **Booz Allen Hamilton** | Cybersecurity Analyst, Junior | Rome, NY | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Cybersecurity-Analyst--Junior_R0255518) |
-| **Proofpoint** | Junior Security Research Engineer | 2 Locations | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://proofpoint.wd5.myworkdayjobs.com/PROOFPOINTCareers/job/Argentina---Remote/Junior-Security-Research-Engineer_R15169-1) |
-| **GD Information Technology** | Network Security Engineer Junior | USA VA Ashburn | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Ashburn/Network-Security-Engineer-Junior_RQ230028-1) |
-| **BMO Bank** | Cyber Security Data Protection Engineer (New or Recent Graduate) | Chicago, IL, USA | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://bmo.wd3.myworkdayjobs.com/external/job/Chicago-IL-USA/Cyber-Security-Data-Protection-Engineer--New-or-Recent-Graduate-_R260033013) |
+| **Proofpoint** | Junior Security Research Engineer | 2 Locations | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://proofpoint.wd5.myworkdayjobs.com/PROOFPOINTCareers/job/Argentina---Remote/Junior-Security-Research-Engineer_R15169-1) |
+| **GD Information Technology** | Network Security Engineer Junior | USA VA Ashburn | 4d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Ashburn/Network-Security-Engineer-Junior_RQ230028-1) |
+| **BMO Bank** | Cyber Security Data Protection Engineer (New or Recent Graduate) | Chicago, IL, USA | 4d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://bmo.wd3.myworkdayjobs.com/external/job/Chicago-IL-USA/Cyber-Security-Data-Protection-Engineer--New-or-Recent-Graduate-_R260033013) |
 | **J.B. Hunt** | Nights Security Operations Coordinator I | Lowell, AR - JB Hunt Corporate B & C | 4d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://jbhunt.wd501.myworkdayjobs.com/careers/job/Lowell-AR---JB-Hunt-Corporate-B--C/Nights-Security-Operations-Coordinator-I_00656342-1) |
 | **Allina Health** | Security Officer | Buffalo Hospital, Mercy Hospital, Abbott Northwestern Hospital +3 more | 4d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://allina.wd5.myworkdayjobs.com/External/job/Abbott-Northwestern-Hospital/Security-Officer_R-0077182) |
 | **The University of Texas at Austin** | Junior Security Analyst | PICKLE RESEARCH CAMPUS | 4d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://utaustin.wd1.myworkdayjobs.com/utstaff/job/PICKLE-RESEARCH-CAMPUS/Junior-Security-Analyst_R_00050413) |
@@ -43,7 +43,7 @@
 
 ---
 
-> ### 4,524 more new grad roles are open right now
+> ### 4,540 more new grad roles are open right now
 >
 > This list is the **last 14 days**. **CareerKernel** holds all 6,254 open new grad roles and 400,000+ other openings from 2,781 employer career pages — searchable by field, location, employer and seniority, with the dead ones already removed and applications autofilled.
 >

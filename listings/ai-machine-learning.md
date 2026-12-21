@@ -2,18 +2,18 @@
 
 # 🤖 AI & Machine Learning
 
-33 new grad roles posted in the last 14 days, newest first. Last rebuilt 21 December 2026, 08:48 UTC.
+30 new grad roles posted in the last 14 days, newest first. Last rebuilt 21 December 2026, 12:30 UTC.
 
 [← All categories](../README.md) · [Search every opening on CareerKernel](https://careerkernel.io/?utm_source=github&utm_campaign=newgrad)
 
 | Company | Role | Location | Posted | H-1B history | Apply |
 |---|---|---|---|---|---|
-| **7-Eleven** | Automation & AI Specialist | VIC - Support Office | 24h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://7eleven.wd3.myworkdayjobs.com/7eleven/job/VIC---Support-Office/Automation---AI-Specialist_JR018894) |
-| **GD Information Technology** | AI Engineer Associate | USA VA Falls Church | 46h |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1) |
+| **7-Eleven** | Automation & AI Specialist | VIC - Support Office | 28h | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://7eleven.wd3.myworkdayjobs.com/7eleven/job/VIC---Support-Office/Automation---AI-Specialist_JR018894) |
+| **GD Information Technology** | AI Engineer Associate | USA VA Falls Church | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1) |
 | **Hartford Fire Ins** | Director, Early Career Programs, Technology, Data & AI | 2 Locations | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://thehartford.wd5.myworkdayjobs.com/careers_external/job/Hartford-CT/Director--Early-Career-Programs--Technology--Data---AI_R2628163) |
 | **Anthropic** | Associate Applied AI, Rotational Program | San Francisco, CA | 2d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) |
-| **Accenture** | Junior Software Engineer AI Enabled | — | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Napoli/Junior-Software-Engineer-AI-Enabled_R00360727) |
-| **Accenture** | Junior Hybrid Cloud & Agentic AI Analyst (all genders) | — | 2d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Kronberg/Junior-Hybrid-Cloud---Agentic-AI-Analyst--all-genders-_R00383004) |
+| **Accenture** | Junior Software Engineer AI Enabled | — | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Napoli/Junior-Software-Engineer-AI-Enabled_R00360727) |
+| **Accenture** | Junior Hybrid Cloud & Agentic AI Analyst (all genders) | — | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Kronberg/Junior-Hybrid-Cloud---Agentic-AI-Analyst--all-genders-_R00383004) |
 | **Goaly** | AI Infra Engineer -- Early Career | Palo Alto, CA, USA | 3d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265) |
 | **Booz Allen Hamilton** | Agentic AI Engineer | 2 Locations, 3 Locations, McLean, VA +1 more | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Alexandria-VA/Agentic-AI-Engineer_R0249306) |
 | **Accenture** | Junior Consultant AI Strategy – Industry & Enterprise | — | 3d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Amsterdam/Junior-Consultant-AI-Strategy---Strategy---Consulting_R00334289) |
@@ -31,20 +31,17 @@
 | **Accenture** | Data and AI Engineer - Junior | — | 11d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Ebene/Data-and-AI-Engineer---Junior_R00332685) |
 | **Salesforce** | AI Builder, Emerging Talent | 3 Locations | 11d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378-1) |
 | **DPR GP** | Leader - Data & AI | 27 Locations | 12d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://mydpr.wd5.myworkdayjobs.com/11212017/job/Baltimore-MD/Leader---Engineering_JR-18630-1) |
-| **Google Operations Center** | Full Stack Developer Specialist - Applied AI and Engineering | IN-HYD-SAR1 | 12d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://google.wd501.myworkdayjobs.com/GOCJobs/job/IN-HYD-SAR1/Full-Stack-Developer-Specialist---Applied-AI-and-Engineering_JR4931) |
+| **Google Operations Center** | Full Stack Developer Specialist - Applied AI and Engineering | IN-HYD-SAR1 | 13d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://google.wd501.myworkdayjobs.com/GOCJobs/job/IN-HYD-SAR1/Full-Stack-Developer-Specialist---Applied-AI-and-Engineering_JR4931) |
 | **Accenture** | AI / ML Engineer | — | 13d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Pune/AI---ML-Engineer_ATCI-5907216-S2076250) |
 | **Accenture** | Enterprise AI Transformation Architect | — | 13d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Chicago-Accenture-Tower-Corp/Enterprise-AI-Transformation-Architect_R00376705-1) |
 | **Workday** | Large Enterprise Customer Base Healthcare Account Executive - Identity (C1.ai) | 11 Locations | 13d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://workday.wd5.myworkdayjobs.com/workday/job/USA-IL-Chicago/Large-Enterprise-Customer-Base-Healthcare-Account-Executive---Identity_JR-0112360) |
 | **Workday** | Medium Enterprise Account Executive - Identity (C1.ai) - Financial Services | 14 Locations | 13d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://workday.wd5.myworkdayjobs.com/workday/job/USA-IL-Chicago/Enterprise-Account-Executive---Identity--C1ai----Financial-Services_JR-0112170) |
 | **AstraZeneca** | Research and Development (R&D) Graduate programme – Data Sciences & AI – US - Gaithersburg, MD | US - Gaithersburg - MD | 13d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Gaithersburg--MD_R-265959) |
 | **AstraZeneca** | Research and Development (R&D) Graduate programme – Data Sciences & AI – US - Cambridge, MA | US - Cambridge Kendall SQ - MA | 13d |  | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Cambridge-Kendall-SQ---MA/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Cambridge--MA_R-265958) |
-| **Procore Technologies** | AI Sales Specialist | 2 Locations, US - California - San Francisco | 13d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://procore.wd12.myworkdayjobs.com/procore_external_careers/job/UK---United-Kingdom---London/AI-Sales-Executive_R0019066) |
-| **Accenture** | AADC-Industry & Function-AI & Data-Life Sciences-Analyst | — | 13d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/AADC-Industry---Function-AI---Data-Life-Sciences-Analyst_R00378122) |
-| **Accenture** | AADC-Industry & Function-AI & Data-Life Sciences-Analyst 2 | — | 13d | ✅ | [![Apply](https://img.shields.io/badge/APPLY-E8432F?style=flat-square)](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/AADC-Industry---Function-AI---Data-Life-Sciences-Analyst-2_R00378125) |
 
 ---
 
-> ### 4,524 more new grad roles are open right now
+> ### 4,540 more new grad roles are open right now
 >
 > This list is the **last 14 days**. **CareerKernel** holds all 6,254 open new grad roles and 400,000+ other openings from 2,781 employer career pages — searchable by field, location, employer and seniority, with the dead ones already removed and applications autofilled.
 >
